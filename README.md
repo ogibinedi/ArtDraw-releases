@@ -64,4 +64,4 @@ Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 ## 🤝 Kredit & Penghargaan
 
 - **TraceDraw Team** — Pengembang asli TraceDraw (Desktop/Rust core engine).
-- **ArtDraw Mobile** — Rancang ulang antarmuka mobile (Jetpack Compose) & optimasi konsep Pocket Mobile oleh [@ogibinedi](https://github.com/ogibinedi).
+- **ArtDraw Mobile** — Rancang ulang antarmuka mobile (Jetpack Compose) & optimasi konsep Pocket Mobile oleh [@ogibinedi](https://github.com/ogibinedi) (Igoy Crative Lab.).
