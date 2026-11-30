@@ -2,7 +2,7 @@
 
 <div align="center">
 
-Aplikasi gambar & ilustrasi berbasis Android yang bertenaga, cepat, dan responsif.
+Aplikasi gambar & ilustrasi berbasis Android yang bertenaga, cepat, dan mengusung konsep **Pocket Mobile-First**.
 
 [![Download APK](https://img.shields.io/badge/Download-ArtDraw%20v0.0.0--rc8%20(arm64--v8a)-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ogibinedi/ArtDraw-releases/raw/main/ArtDraw-v0.0.0-rc8-arm64-v8a-release.apk)
 
@@ -12,20 +12,28 @@ Aplikasi gambar & ilustrasi berbasis Android yang bertenaga, cepat, dan responsi
 
 ## 📖 Tentang ArtDraw
 
-**ArtDraw** merupakan proyek turunan (*port & fork*) dari aplikasi desktop yang dikembangkan oleh **TraceDraw Team**.
+**ArtDraw** merupakan proyek turunan (*port & fork*) dari aplikasi yang dikembangkan oleh **TraceDraw Team**.
 
-Versi desktop aslinya ditenagai oleh core/engine berbasis **Rust** untuk performa tinggi. Pada proyek ini, **ArtDraw** menghadirkan pengalaman tersebut ke platform **Android Mobile** dengan mempertahankan performa mesin Rust yang sama, dipadukan dengan antarmuka pengguna (UI) modern yang dibangun khusus menggunakan **Jetpack Compose** agar nyaman dan intuitif digunakan di perangkat layar sentuh/mobile.
+Versi desktop aslinya ditenagai oleh core/engine berbasis **Rust** untuk performa tinggi. TraceDraw sendiri memiliki versi Android debug, namun antarmukanya masih merupakan porting langsung dari tata letak desktop sehingga menunya padat, menumpuk, dan kurang nyaman digunakan di layar ponsel.
 
-### ✨ Fitur & Sorotan
-- **Powerful Engine:** Memanfaatkan core engine berbasis Rust dari TraceDraw untuk pemrosesan gambar dan kanvas yang efisien.
-- **Mobile-First Interface:** Antarmuka kustom yang dirancang dari nol menggunakan Jetpack Compose, disesuaikan untuk workflow layar sentuh ponsel dan tablet.
-- **High Performance:** Dukungan arsitektur `arm64-v8a` yang optimal.
+Melihat kendala tersebut, **ArtDraw** hadir sebagai solusi kustom mandiri:
+- **Rust Engine Tetap Dipertahankan:** Performa rendering dan kanvas super cepat khas Rust tetap menjadi fondasi utama.
+- **Konsep True "Pocket Mobile":** Antarmuka (UI) dibangun ulang sepenuhnya dari nol menggunakan **Jetpack Compose**. Tata letak menu dan toolbars dipecah, ditata ulang secara ergonomis, dan dirancang khusus agar benar-benar intuitif, *user-friendly*, serta nyaman dipakai dengan satu atau dua jempol di layar smartphone.
+
+---
+
+## ✨ Fitur & Keunggulan
+
+- 🦀 **Powerful Rust Core:** Memanfaatkan engine Rust berkinerja tinggi untuk pemrosesan grafis dan kanvas tanpa kompromi.
+- 📱 **Pocket Mobile Redesign:** Tidak ada lagi menu numpuk bergaya desktop. UI didesain ulang total agar pas di saku dan ramah sentuhan (*touch-optimized*).
+- 🎨 **Modern Jetpack Compose UI:** Komponen antarmuka modern yang halus, responsif, dan adaptif terhadap rotasi maupun berbagai resolusi layar HP.
+- ⚡ **Optimal Performance:** Dibuat khusus untuk arsitektur 64-bit (`arm64-v8a`).
 
 ---
 
 ## 📥 Download APK
 
-Unduh rilis terbaru langsung melalui link di bawah:
+Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 
 <div align="center">
 
@@ -55,5 +63,5 @@ Unduh rilis terbaru langsung melalui link di bawah:
 
 ## 🤝 Kredit & Penghargaan
 
-- **TraceDraw Team** — Pengembang asli TraceDraw (Desktop) dan core engine berbasis Rust.
-- **ArtDraw Mobile** — Port Android & antarmuka kustom Jetpack Compose oleh [@ogibinedi](https://github.com/ogibinedi).
+- **TraceDraw Team** — Pengembang asli TraceDraw (Desktop/Rust core engine).
+- **ArtDraw Mobile** — Rancang ulang antarmuka mobile (Jetpack Compose) & optimasi konsep Pocket Mobile oleh [@ogibinedi](https://github.com/ogibinedi).
