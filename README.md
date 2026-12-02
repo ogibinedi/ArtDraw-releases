@@ -4,7 +4,7 @@
 
 Aplikasi gambar & ilustrasi berbasis Android yang bertenaga, cepat, dan mengusung konsep **Pocket Mobile-First**.
 
-[![Download APK](https://img.shields.io/badge/Download-ArtDraw%20v0.1.1--rc8%20(arm64--v8a)-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ogibinedi/ArtDraw-releases/raw/main/ArtDraw-v0.1.1-rc8-arm64-v8a-release.apk)
+[![Download APK](https://img.shields.io/badge/Download-ArtDraw%20Latest%20Release-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ogibinedi/ArtDraw-releases/releases/latest)
 
 </div>
 
@@ -37,7 +37,7 @@ Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 
 <div align="center">
 
-🔗 **[Download ArtDraw v0.1.1-rc8 (arm64-v8a)](https://github.com/ogibinedi/ArtDraw-releases/raw/main/ArtDraw-v0.1.1-rc8-arm64-v8a-release.apk)** *(Direct APK Download)*
+🔗 **[Download ArtDraw (GitHub Releases)](https://github.com/ogibinedi/ArtDraw-releases/releases/latest)** *(Halaman Rilis Resmi)*
 
 </div>
 
