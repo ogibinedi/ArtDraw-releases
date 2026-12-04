@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<img src="cover.jpg" width="640" />
+
 Aplikasi gambar & ilustrasi berbasis Android yang bertenaga, cepat, dan mengusung konsep **Pocket Mobile-First**.
 
 [![Download APK](https://img.shields.io/badge/Download-ArtDraw%20Latest%20Release-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ogibinedi/ArtDraw-releases/releases/latest)
@@ -49,10 +51,10 @@ Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 
 | | |
 |:---:|:---:|
-| <img src="cover.jpg" width="320" /> | <img src="main.jpg" width="320" /> |
-| <img src="canvas.jpg" width="320" /> | <img src="tools.jpg" width="320" /> |
-| <img src="layer.jpg" width="320" /> | <img src="pallet.jpg" width="320" /> |
-| <img src="quick.jpg" width="320" /> | <img src="drawer.jpg" width="320" /> |
+| <img src="main.jpg" width="320" /> | <img src="canvas.jpg" width="320" /> |
+| <img src="tools.jpg" width="320" /> | <img src="layer.jpg" width="320" /> |
+| <img src="pallet.jpg" width="320" /> | <img src="quick.jpg" width="320" /> |
+| <img src="drawer.jpg" width="320" /> | |
 
 </div>
 
