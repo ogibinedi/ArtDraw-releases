@@ -49,13 +49,10 @@ Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 
 | | |
 |:---:|:---:|
-| <img src="artdraw_01.png" width="320" /> | <img src="artdraw_02.png" width="320" /> |
-| <img src="artdraw_03.png" width="320" /> | <img src="artdraw_04.png" width="320" /> |
-| <img src="artdraw_05.png" width="320" /> | <img src="artdraw_06.png" width="320" /> |
-| <img src="artdraw_07.png" width="320" /> | <img src="artdraw_08.png" width="320" /> |
-| <img src="artdraw_09.png" width="320" /> | <img src="artdraw_10.png" width="320" /> |
-| <img src="artdraw_11.png" width="320" /> | <img src="artdraw_12.png" width="320" /> |
-| <img src="artdraw_13.png" width="320" /> | |
+| <img src="cover.jpg" width="320" /> | <img src="main.jpg" width="320" /> |
+| <img src="canvas.jpg" width="320" /> | <img src="tools.jpg" width="320" /> |
+| <img src="layer.jpg" width="320" /> | <img src="pallet.jpg" width="320" /> |
+| <img src="quick.jpg" width="320" /> | <img src="drawer.jpg" width="320" /> |
 
 </div>
 
