@@ -45,6 +45,17 @@ Unduh dan coba rilis terbaru langsung dari tombol atau link berikut:
 
 ---
 
+## 💎 Lisensi Pro (Pricelist)
+
+Buka seluruh fitur lengkap **ArtDraw Pro** dengan sekali bayar tanpa biaya langganan:
+
+- **Harga:** Mulai dari **Rp 35.000,-** / *license key*
+- **Sistem Lisensi:** *Lifetime Purchase* (sekali beli untuk selamanya)
+- **Pembaruan:** Aplikasi akan selalu mendapatkan *update* fitur dan perbaikan secara berkala
+- **Pemesanan / Kontak:** Telegram `085162912471` (*Chat Only*)
+
+---
+
 ## 📱 Tangkapan Layar (Screenshots)
 
 <div align="center">
